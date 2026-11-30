@@ -529,8 +529,8 @@
                         </goals>
                         <configuration>
                             <name>build.version</name>
-                            <value>${parsedVersion.qualifier}</value>
-                            <regex>^SNAPSHOT$</regex>
+                            <value>${parsedVersion.qualifier}${snapshot.qualifier.version}</value>
+                            <regex>^SNAPSHOT${snapshot.qualifier.version}$</regex>
                             <replacement>${snapshot.qualifier.version}</replacement>
                             <failIfNoMatch>false</failIfNoMatch>
                         </configuration>
