@@ -1,5 +1,5 @@
 # Tridion OData v4 Framework 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.sdl/odata/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.sdl/odata)
+[![Maven Central](https://img.shields.io/maven-central/v/com.sdl/odata)](https://central.sonatype.com/artifact/com.sdl/odata)
 
 This is the Tridion Open Data Framework based on the [OData standard](http://www.odata.org/) fully implemented in Java. The framework provides a Java implementation of the OData Service and Java Client Libraries, aligned to the OData v4 OASIS standard.
 
